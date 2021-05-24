@@ -7,7 +7,7 @@
 |Notary|No|
 
 ### Procedures
-1. **Prerequisite**
+1. **Prerequisites**
     - **Mandatory**: A pre-filing appointment with the assigned planner
     - *Recommended*: Pre-plan check consultation with the Los Angeles Department of Building and Safety (LADBS)
 1. Assigned staff reviews the application.
