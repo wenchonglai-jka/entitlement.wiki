@@ -1,4 +1,4 @@
-### Related Documents/Referrals
+### Procedures for Related Documents/Referrals
 **[Geographic Project Planning Referral](https://github.com/wenchonglai-jka/entitlement/wiki/Geographic-Project-Planning-Referral)**
 
 **[Citywide Design Guidelines Compliance Review Form](https://github.com/wenchonglai-jka/entitlement/wiki/Citywide-Design-Guidelines-Compliance-Review-Form)**
