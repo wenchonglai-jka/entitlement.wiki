@@ -5,8 +5,7 @@
 |-|-|
 |Agency|LADBS|
 |Notary|No|
-|Applicant|An applicant is a person with a **lasting interest in the completed project** such as the **property owner** or a **lessee/user** of a
-project. An applicant is **NOT** someone filing a case *on behalf of a client* (i.e. usually **NOT** *the agent/representative*)|
+|Applicant|An applicant is a person with a **lasting interest in the completed project** such as the **property owner** or a **lessee/user** of a project. An applicant is **NOT** someone filing a case *on behalf of a client* (i.e. usually **NOT** *the agent/representative*)|
 
 ### Procedures
 1. Complete the ***Preliminary Zoning Assessment***
