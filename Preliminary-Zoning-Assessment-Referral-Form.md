@@ -10,5 +10,5 @@
 ### Procedures
 1. Complete the ***Preliminary Zoning Assessment***
     |Section|To Be Completed By|
-    |-|-|-|
-    |I|Project Info|Applicant|
+    |-|-|
+    |I. Project Info|Applicant|
