@@ -15,4 +15,4 @@
     |II. Housing Development Project determination|LADCP Staff|
     |III. Preliminary Zoning Assessment|LADBS Staff|
 2. File LADCP Application
-    Once the architectural plans are stamped and signed by LADBS, the [LADCP application](https://planning.lacity.org/development-services/appointment/form) may be filed.
+    - Once the architectural plans are stamped and signed by LADBS, the [LADCP application](https://planning.lacity.org/development-services/appointment/form) may be filed.
