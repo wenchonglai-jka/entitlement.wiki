@@ -4,7 +4,7 @@
 |||
 |-|-|
 |Agency|LADBS|
-|Notary|No|
+|Notary|Not Required|
 |Applicant Information|**Required**|
 |Applicant Definition|An applicant is a person with a **lasting interest in the completed project** such as the **property owner** or a **lessee/user** of a project. An applicant is **NOT** someone filing a case *on behalf of a client* (i.e. usually **NOT** *the agent/representative*)|
 
