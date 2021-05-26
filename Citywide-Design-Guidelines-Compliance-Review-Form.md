@@ -4,7 +4,7 @@
 |||
 |-|-|
 |Agency|LADCP|
-|Notary|No|
+|Notary|Not Required|
 
 ### Procedures
 1.  Provide a short paragraph describing how, and to what extent, the project has complied with each of the
