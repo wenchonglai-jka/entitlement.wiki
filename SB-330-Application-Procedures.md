@@ -16,5 +16,5 @@
       - [How to Fill This Form](https://github.com/wenchonglai-jka/entitlement/wiki/Preliminary-Zoning-Assessment-Referral-Form)
     - **LADBS Building Permits and Certificates of Occupancy** 
       - Obtainable from [LADBS Online Building Records](https://www.ladbs.org/services/check-status/online-building-records)
-    - **HCID SB330 Determination letter
+    - **HCID SB330 Determination letter**
       - [How to Obtain This](https://github.com/wenchonglai-jka/entitlement/wiki/%5BHCID%5D-SB330-Determination-letter)**
