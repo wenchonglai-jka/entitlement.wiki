@@ -11,7 +11,7 @@
     - **Affordable Housing Referral Form**
       - [Form Link](https://planning.lacity.org/odocument/24647ff3-7276-4b4e-8d80-cc1c7811f5dc/Affordable%20Housing%20Referral%20Form.pdf)
   - *Other Agencies*
-    - **LADBS/LADCP [Preliminary Zoning Assessment Referral Form]**
+    - **LADBS/LADCP Preliminary Zoning Assessment Referral Form**
       - [Form Link](https://planning.lacity.org/odocument/8311dcfc-3c99-4167-9532-3c278e28a22c/Preliminary%20Zoning%20Assessment.pdf)
       - [How to Fill This Form](https://github.com/wenchonglai-jka/entitlement/wiki/Preliminary-Zoning-Assessment-Referral-Form)
     - **LADBS Building Permits and Certificates of Occupancy** 
