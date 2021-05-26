@@ -4,7 +4,8 @@
 |||
 |-|-|
 |Agency|LADCP|
-|Notary|No|
+|Notary|Not Required|
+|Applicant Information|Not Required|
 
 ### Procedures
 1. **Prerequisites**
