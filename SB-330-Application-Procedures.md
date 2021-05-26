@@ -1,6 +1,6 @@
 ### Procedures for Related Documents/Referrals
-- LADCP Discretionary Action Application Package
-  - **LADCP**
+- **LADCP Discretionary Action Application Package**
+  - *LADCP*
     - **Geographic Project Planning Referral Form**
       - [Form Link](https://planning.lacity.org/odocument/f2d304e9-f477-47c2-9757-8c88c11351b8/Geographic%20Project%20Planning%20Referral.pdf)
       - [How to Fill This Form](https://github.com/wenchonglai-jka/entitlement/wiki/Geographic-Project-Planning-Referral)
@@ -10,7 +10,7 @@
         - [Sample Form](https://planning.lacity.org/odocument/f53eed4d-2632-4027-a9e6-4cefeaf06cbd/Citywide%20Design%20Guidelines%20SAMPLE.pdf)
     - **Affordable Housing Referral Form**
       - [Form Link](https://planning.lacity.org/odocument/24647ff3-7276-4b4e-8d80-cc1c7811f5dc/Affordable%20Housing%20Referral%20Form.pdf)
-  - **Other Agencies**
+  - *Other Agencies*
     - **LADBS/LADCP [Preliminary Zoning Assessment Referral Form]**
       - [Form Link](https://planning.lacity.org/odocument/8311dcfc-3c99-4167-9532-3c278e28a22c/Preliminary%20Zoning%20Assessment.pdf)
       - [How to Fill This Form](https://github.com/wenchonglai-jka/entitlement/wiki/Preliminary-Zoning-Assessment-Referral-Form)
