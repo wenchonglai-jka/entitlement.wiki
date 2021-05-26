@@ -9,9 +9,9 @@
       - [Sample Form](https://planning.lacity.org/odocument/f53eed4d-2632-4027-a9e6-4cefeaf06cbd/Citywide%20Design%20Guidelines%20SAMPLE.pdf)
   - **LADCP [Affordable Housing Referral Form]**
     - [Form Link](https://planning.lacity.org/odocument/24647ff3-7276-4b4e-8d80-cc1c7811f5dc/Affordable%20Housing%20Referral%20Form.pdf)
-  - **Building Permits and Certificates of Occupancy** 
-    - Obtainable from [LADBS Online Building Records](https://www.ladbs.org/services/check-status/online-building-records)
   - **LADBS/LADCP [Preliminary Zoning Assessment Referral Form]**
     - [Form Link](https://planning.lacity.org/odocument/8311dcfc-3c99-4167-9532-3c278e28a22c/Preliminary%20Zoning%20Assessment.pdf)
     - [How to Fill This Form](https://github.com/wenchonglai-jka/entitlement/wiki/Preliminary-Zoning-Assessment-Referral-Form)
+  - **LADBS Building Permits and Certificates of Occupancy** 
+    - Obtainable from [LADBS Online Building Records](https://www.ladbs.org/services/check-status/online-building-records)
   - **HCID [SB330 Determination letter](https://github.com/wenchonglai-jka/entitlement/wiki/%5BHCID%5D-SB330-Determination-letter)**
