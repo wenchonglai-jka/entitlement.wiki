@@ -1,5 +1,5 @@
 ### Procedures for Related Documents/Referrals
-- ** Department of City Planning (DCP) Application ([CP7771.1](https://planning.lacity.org/odocument/3d913582-d6e7-4375-90e8-3e276b9c28bb/Department%20of%20City%20Planning%20Application.pdf)) Package**
+- ** Department of City Planning (DCP) Application ([CP-7771.1](https://planning.lacity.org/odocument/3d913582-d6e7-4375-90e8-3e276b9c28bb/Department%20of%20City%20Planning%20Application.pdf)) Package**
   - *LADCP*
     - **Geographic Project Planning Referral Form**
       - [Form Link](https://planning.lacity.org/odocument/f2d304e9-f477-47c2-9757-8c88c11351b8/Geographic%20Project%20Planning%20Referral.pdf)
