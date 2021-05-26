@@ -17,5 +17,7 @@
     - **LADBS Building Permits and Certificates of Occupancy** 
       - Obtainable from [LADBS Online Building Records](https://www.ladbs.org/services/check-status/online-building-records)
     - **BOE Planning Case Referral Form(PCRF)**
+    - **LA Sanitation Case Referral**
+      - [LID Documents](https://www.lacitysan.org/san/faces/home/portal/s-lsh-wwd/s-lsh-wwd-wp/s-lsh-wwd-wp-lid/s-lsh-wwd-wp-lid-ld?_afrLoop=11023551721390291&_afrWindowMode=0&_afrWindowId=null&_adf.ctrl-state=19i2yz19hs_316#!%40%40%3F_afrWindowId%3Dnull%26_afrLoop%3D11023551721390291%26_afrWindowMode%3D0%26_adf.ctrl-state%3D19i2yz19hs_320)
     - **HCID SB330 Determination letter**
       - [How to Obtain This](https://github.com/wenchonglai-jka/entitlement/wiki/%5BHCID%5D-SB330-Determination-letter)**
